@@ -5,6 +5,7 @@ import { LuGraduationCap } from 'react-icons/lu';
 import RamsaysDetailingImg from '../public/ramsaysdetailing.png';
 import FacialRecognitionImg from '../public/facialrecognition.png';
 import NginxImg from '../public/nginx.png';
+import RamsaysITImg from '../public/ramsays-it-logo.jpg';
 
 export const links = [
   {
@@ -92,6 +93,14 @@ export const projectsData = [
   //   tags: ['Java', 'Vite', 'React', 'Tailwind', 'Framer'],
   //   imageUrl: wordanalyticsImg,
   // },
+  {
+    title: 'Information Technology',
+    description:
+      'A comprehensive IT services website for Ramsay\'s Services. This site provides information about IT services, contact details, and portfolio of work.',
+    tags: ['Next.js', 'TypeScript', 'Tailwind', 'React'],
+    imageUrl: RamsaysITImg,
+    url: 'https://information-technology.ramsaysdetailing.ca'
+  },
 ] as const;
 
 export const skillsData = [
